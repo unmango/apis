@@ -23,11 +23,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798432952,
-        "narHash": "sha256-GSD79wxASsxlSz3t4rhAdJqIB4c3gtu9xiuKn4X0fb0=",
+        "lastModified": 1798443301,
+        "narHash": "sha256-w4KI4WEhHbaswP+6bbORZTIBwtN/OXoGVCs/08J17Q8=",
         "owner": "UnstoppableMango",
         "repo": "a2b",
-        "rev": "3645684b0214b8fb5afbad0eccd85864fc29f174",
+        "rev": "772f12826825a768df4ece2aaccc17e2c5783d5e",
         "type": "github"
       },
       "original": {
@@ -604,11 +604,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797872706,
-        "narHash": "sha256-rm3xdai0vCg4Rnt3AViD/XVZaSxa5P+ZhIhYTKWBvN0=",
+        "lastModified": 1798440003,
+        "narHash": "sha256-l68M2NhzQXNLshRdaTH9JMnbOck3mCkgeNFQ2JXSO+k=",
         "owner": "UnstoppableMango",
         "repo": "nix",
-        "rev": "41356c9851ec39024494d62ef79332ff8ec287a7",
+        "rev": "f6b559b4b90054c1dc4c8f9df975b36bb4fb232c",
         "type": "github"
       },
       "original": {
